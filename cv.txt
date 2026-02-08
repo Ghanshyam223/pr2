@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple CV</title>
+</head>
+<body>
+  <h1>Full Name</h1>
+  <p>Address line 1<br>City, State ZIP<br>Email: you@example.com | Phone: +91-XXXXXXXXXX</p>
+
+  <h2>Objective</h2>
+  <p>Brief statement about your career goals and what you bring to the role (1–2 sentences).</p>
+
+  <h2>Education</h2>
+  <ul>
+    <li><strong>Degree, Major</strong> — University Name, Year</li>
+    <li><strong>High School</strong> — School Name, Year</li>
+  </ul>
+
+  <h2>Work Experience</h2>
+  <ul>
+    <li>
+      <strong>Job Title</strong> — Company Name (Month Year – Month Year)
+      <br>
+      • One-line description of responsibilities or achievements.
+      <br>
+      • Another relevant responsibility or achievement.
+    </li>
+    <li>
+      <strong>Previous Job Title</strong> — Previous Company (Month Year – Month Year)
+      <br>
+      • One-line description of responsibilities or achievements.
+    </li>
+  </ul>
+
+  <h2>Skills</h2>
+  <p>List technical and soft skills separated by commas (e.g., C, HTML, CSS, JavaScript, Communication, Teamwork).</p>
+
+  <h2>Projects</h2>
+  <ul>
+    <li><strong>Project Name</strong> — Short description (tech used)</li>
+    <li><strong>Another Project</strong> — Short description (tech used)</li>
+  </ul>
+
+  <h2>Certifications</h2>
+  <ul>
+    <li>Certification Name — Issuer (Year)</li>
+  </ul>
+
+  <h2>Languages</h2>
+  <p>English (fluent), Hindi (native), [other languages]</p>
+
+  <h2>References</h2>
+  <p>Available on request.</p>
+</body>
+</html>
